@@ -4,7 +4,7 @@
  */
 export const API_BASE_URL =
   (import.meta.env["VITE_API_BASE_URL"] as string | undefined) ??
-  "https://project-hub-server-xntc.onrender.com/api/v1";
+  "https://script-hub-kcsa.onrender.com/api/v1";
 
 export const TOKEN_KEY = "projecthub.token";
 
